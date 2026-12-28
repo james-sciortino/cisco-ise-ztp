@@ -5,8 +5,12 @@ setting `guestinfo.ise.ztp`. Prepare a configuration, encode it locally, and sup
 it to the powered-off ISE VM before booting. No Python package, MCP server, or
 vCenter is required for this workflow.
 
-**Status: instructions prepared; end-to-end installation and restoration have not
-been validated in this project.** The blog remains a draft until that work succeeds.
+**Status** — ISE read the ZTP configuration and began installing applications.
+The backup restore failed on a hostname capitalization mismatch. End-to-end
+migration remains unverified.
+
+Read the [published walkthrough](https://james-sciortino.com/cisco-ise-3-5-ztp-on-standalone-esxi-a-configuration-file-and-one-vm-setting/)
+or its [Markdown version](docs/technical-blog.md).
 
 ## Start here
 
